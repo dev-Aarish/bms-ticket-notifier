@@ -1,61 +1,61 @@
 {
   "shows": {
-    "FSCK|152459|20261218|PICTURE PERFECT": {
+    "FSCK|152471|20261220|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "07:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "PICTURE PERFECT",
       "price": "680.00",
-      "status": "0"
+      "status": "1"
     },
-    "FSCK|152459|20261218|SILVER": {
+    "FSCK|152471|20261220|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "07:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "SILVER",
       "price": "500.00",
       "status": "3"
     },
-    "FSCK|152460|20261218|PICTURE PERFECT": {
+    "FSCK|152472|20261220|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "10:20 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "PICTURE PERFECT",
-      "price": "750.00",
+      "price": "630.00",
       "status": "0"
     },
-    "FSCK|152460|20261218|SILVER": {
+    "FSCK|152472|20261220|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "10:20 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "SILVER",
-      "price": "720.00",
+      "price": "600.00",
       "status": "2"
     },
-    "FSCK|152461|20261218|PICTURE PERFECT": {
+    "FSCK|152473|20261220|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "01:40 PM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "PICTURE PERFECT",
       "price": "820.00",
       "status": "0"
     },
-    "FSCK|152461|20261218|SILVER": {
+    "FSCK|152473|20261220|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "01:40 PM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "SILVER",
       "price": "790.00",
       "status": "2"
     }
   },
   "dates": {
-    "20261217": "AVAILABLE",
-    "20261218": "BOOKABLE",
+    "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
-    "20261220": "AVAILABLE",
+    "20261220": "BOOKABLE",
     "20261221": "NOT_OPEN",
     "20261222": "NOT_OPEN",
-    "20261223": "NOT_OPEN"
+    "20261223": "NOT_OPEN",
+    "20261224": "NOT_OPEN"
   }
 }

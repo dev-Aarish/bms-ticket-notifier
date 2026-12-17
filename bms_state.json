@@ -1,57 +1,57 @@
 {
   "shows": {
-    "FSCK|152453|20261217|PICTURE PERFECT": {
+    "FSCK|152459|20261218|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "07:00 AM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "680.00",
       "status": "0"
     },
-    "FSCK|152453|20261217|SILVER": {
+    "FSCK|152459|20261218|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "07:00 AM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "SILVER",
-      "price": "650.00",
-      "status": "2"
+      "price": "500.00",
+      "status": "3"
     },
-    "FSCK|152454|20261217|PICTURE PERFECT": {
+    "FSCK|152460|20261218|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "10:20 AM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "750.00",
       "status": "0"
     },
-    "FSCK|152454|20261217|SILVER": {
+    "FSCK|152460|20261218|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "10:20 AM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "SILVER",
       "price": "720.00",
       "status": "2"
     },
-    "FSCK|152455|20261217|PICTURE PERFECT": {
+    "FSCK|152461|20261218|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "01:40 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "PICTURE PERFECT",
-      "price": "700.00",
+      "price": "820.00",
       "status": "0"
     },
-    "FSCK|152455|20261217|SILVER": {
+    "FSCK|152461|20261218|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "01:40 PM",
-      "date": "20261217",
+      "date": "20261218",
       "cat": "SILVER",
-      "price": "670.00",
+      "price": "790.00",
       "status": "2"
     }
   },
   "dates": {
-    "20261217": "BOOKABLE",
-    "20261218": "AVAILABLE",
+    "20261217": "AVAILABLE",
+    "20261218": "BOOKABLE",
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "NOT_OPEN",

@@ -1,12 +1,61 @@
 {
-  "shows": {},
+  "shows": {
+    "FSCK|153380|20261221|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "07:00 AM",
+      "date": "20261221",
+      "cat": "PICTURE PERFECT",
+      "price": "400.00",
+      "status": "1"
+    },
+    "FSCK|153380|20261221|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "07:00 AM",
+      "date": "20261221",
+      "cat": "SILVER",
+      "price": "290.00",
+      "status": "3"
+    },
+    "FSCK|153381|20261221|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "10:20 AM",
+      "date": "20261221",
+      "cat": "PICTURE PERFECT",
+      "price": "460.00",
+      "status": "0"
+    },
+    "FSCK|153381|20261221|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "10:20 AM",
+      "date": "20261221",
+      "cat": "SILVER",
+      "price": "380.00",
+      "status": "3"
+    },
+    "FSCK|153382|20261221|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "01:40 PM",
+      "date": "20261221",
+      "cat": "PICTURE PERFECT",
+      "price": "480.00",
+      "status": "0"
+    },
+    "FSCK|153382|20261221|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "01:40 PM",
+      "date": "20261221",
+      "cat": "SILVER",
+      "price": "450.00",
+      "status": "2"
+    }
+  },
   "dates": {
-    "20261220": "BOOKABLE",
-    "20261221": "AVAILABLE",
+    "20261221": "BOOKABLE",
     "20261222": "AVAILABLE",
     "20261223": "AVAILABLE",
     "20261224": "NOT_OPEN",
     "20261225": "NOT_OPEN",
-    "20261226": "NOT_OPEN"
+    "20261226": "NOT_OPEN",
+    "20261227": "NOT_OPEN"
   }
 }

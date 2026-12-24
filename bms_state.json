@@ -1,29 +1,61 @@
 {
   "shows": {
-    "FSCK|153382|20261221|PICTURE PERFECT": {
+    "FSCK|153496|20261224|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
-      "time": "01:40 PM",
-      "date": "20261221",
+      "time": "08:00 AM",
+      "date": "20261224",
       "cat": "PICTURE PERFECT",
-      "price": "480.00",
-      "status": "1"
-    },
-    "FSCK|153382|20261221|SILVER": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "01:40 PM",
-      "date": "20261221",
-      "cat": "SILVER",
       "price": "450.00",
-      "status": "2"
+      "status": "0"
+    },
+    "FSCK|153496|20261224|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "08:00 AM",
+      "date": "20261224",
+      "cat": "SILVER",
+      "price": "320.00",
+      "status": "3"
+    },
+    "FSCK|153497|20261224|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "11:10 AM",
+      "date": "20261224",
+      "cat": "PICTURE PERFECT",
+      "price": "500.00",
+      "status": "0"
+    },
+    "FSCK|153497|20261224|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "11:10 AM",
+      "date": "20261224",
+      "cat": "SILVER",
+      "price": "430.00",
+      "status": "3"
+    },
+    "FSCK|153498|20261224|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "02:20 PM",
+      "date": "20261224",
+      "cat": "PICTURE PERFECT",
+      "price": "570.00",
+      "status": "0"
+    },
+    "FSCK|153498|20261224|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "02:20 PM",
+      "date": "20261224",
+      "cat": "SILVER",
+      "price": "500.00",
+      "status": "3"
     }
   },
   "dates": {
-    "20261221": "BOOKABLE",
-    "20261222": "AVAILABLE",
-    "20261223": "AVAILABLE",
-    "20261224": "NOT_OPEN",
-    "20261225": "NOT_OPEN",
-    "20261226": "NOT_OPEN",
-    "20261227": "NOT_OPEN"
+    "20261224": "BOOKABLE",
+    "20261225": "AVAILABLE",
+    "20261226": "AVAILABLE",
+    "20261227": "AVAILABLE",
+    "20261228": "NOT_OPEN",
+    "20261229": "NOT_OPEN",
+    "20261230": "NOT_OPEN"
   }
 }

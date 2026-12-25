@@ -6,14 +6,14 @@
       "date": "20261226",
       "cat": "PICTURE PERFECT",
       "price": "450.00",
-      "status": "1"
+      "status": "0"
     },
     "FSCK|153549|20261226|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "08:00 AM",
       "date": "20261226",
       "cat": "SILVER",
-      "price": "320.00",
+      "price": "380.00",
       "status": "3"
     },
     "FSCK|153550|20261226|PICTURE PERFECT": {
@@ -29,8 +29,8 @@
       "time": "11:10 AM",
       "date": "20261226",
       "cat": "SILVER",
-      "price": "430.00",
-      "status": "3"
+      "price": "480.00",
+      "status": "2"
     },
     "FSCK|153551|20261226|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
@@ -45,17 +45,65 @@
       "time": "02:20 PM",
       "date": "20261226",
       "cat": "SILVER",
+      "price": "550.00",
+      "status": "2"
+    },
+    "FSCK|153555|20261227|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "08:00 AM",
+      "date": "20261227",
+      "cat": "PICTURE PERFECT",
+      "price": "450.00",
+      "status": "0"
+    },
+    "FSCK|153555|20261227|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "08:00 AM",
+      "date": "20261227",
+      "cat": "SILVER",
+      "price": "380.00",
+      "status": "3"
+    },
+    "FSCK|153556|20261227|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "11:10 AM",
+      "date": "20261227",
+      "cat": "PICTURE PERFECT",
+      "price": "500.00",
+      "status": "0"
+    },
+    "FSCK|153556|20261227|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "11:10 AM",
+      "date": "20261227",
+      "cat": "SILVER",
+      "price": "480.00",
+      "status": "2"
+    },
+    "FSCK|153557|20261227|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "02:20 PM",
+      "date": "20261227",
+      "cat": "PICTURE PERFECT",
+      "price": "570.00",
+      "status": "0"
+    },
+    "FSCK|153557|20261227|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "02:20 PM",
+      "date": "20261227",
+      "cat": "SILVER",
       "price": "500.00",
       "status": "3"
     }
   },
   "dates": {
-    "20261225": "AVAILABLE",
-    "20261226": "BOOKABLE",
-    "20261227": "AVAILABLE",
+    "20261226": "AVAILABLE",
+    "20261227": "BOOKABLE",
     "20261228": "NOT_OPEN",
     "20261229": "NOT_OPEN",
     "20261230": "NOT_OPEN",
-    "20261231": "NOT_OPEN"
+    "20261231": "NOT_OPEN",
+    "20270101": "NOT_OPEN"
   }
 }

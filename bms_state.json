@@ -1,5 +1,53 @@
 {
   "shows": {
+    "FSCK|153591|20261228|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "08:00 AM",
+      "date": "20261228",
+      "cat": "PICTURE PERFECT",
+      "price": "430.00",
+      "status": "1"
+    },
+    "FSCK|153591|20261228|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "08:00 AM",
+      "date": "20261228",
+      "cat": "SILVER",
+      "price": "320.00",
+      "status": "3"
+    },
+    "FSCK|153592|20261228|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "11:10 AM",
+      "date": "20261228",
+      "cat": "PICTURE PERFECT",
+      "price": "510.00",
+      "status": "0"
+    },
+    "FSCK|153592|20261228|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "11:10 AM",
+      "date": "20261228",
+      "cat": "SILVER",
+      "price": "400.00",
+      "status": "3"
+    },
+    "FSCK|153593|20261228|PICTURE PERFECT": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "02:20 PM",
+      "date": "20261228",
+      "cat": "PICTURE PERFECT",
+      "price": "600.00",
+      "status": "1"
+    },
+    "FSCK|153593|20261228|SILVER": {
+      "venue": "INOX: South City, Kolkata",
+      "time": "02:20 PM",
+      "date": "20261228",
+      "cat": "SILVER",
+      "price": "490.00",
+      "status": "3"
+    },
     "FSCK|153654|20261230|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "08:00 AM",
@@ -22,7 +70,7 @@
       "date": "20261230",
       "cat": "PICTURE PERFECT",
       "price": "510.00",
-      "status": "1"
+      "status": "0"
     },
     "FSCK|153655|20261230|SILVER": {
       "venue": "INOX: South City, Kolkata",
@@ -50,12 +98,12 @@
     }
   },
   "dates": {
-    "20261227": "BOOKABLE",
-    "20261228": "AVAILABLE",
+    "20261228": "BOOKABLE",
     "20261229": "AVAILABLE",
     "20261230": "AVAILABLE",
     "20261231": "NOT_OPEN",
     "20270101": "NOT_OPEN",
-    "20270102": "NOT_OPEN"
+    "20270102": "NOT_OPEN",
+    "20270103": "NOT_OPEN"
   }
 }

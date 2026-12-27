@@ -1,52 +1,52 @@
 {
   "shows": {
-    "FSCK|153555|20261227|PICTURE PERFECT": {
+    "FSCK|153654|20261230|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "08:00 AM",
-      "date": "20261227",
+      "date": "20261230",
       "cat": "PICTURE PERFECT",
-      "price": "450.00",
-      "status": "1"
+      "price": "380.00",
+      "status": "2"
     },
-    "FSCK|153555|20261227|SILVER": {
+    "FSCK|153654|20261230|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "08:00 AM",
-      "date": "20261227",
+      "date": "20261230",
       "cat": "SILVER",
-      "price": "380.00",
+      "price": "320.00",
       "status": "3"
     },
-    "FSCK|153556|20261227|PICTURE PERFECT": {
+    "FSCK|153655|20261230|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "11:10 AM",
-      "date": "20261227",
+      "date": "20261230",
       "cat": "PICTURE PERFECT",
-      "price": "500.00",
-      "status": "0"
+      "price": "510.00",
+      "status": "1"
     },
-    "FSCK|153556|20261227|SILVER": {
+    "FSCK|153655|20261230|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "11:10 AM",
-      "date": "20261227",
+      "date": "20261230",
       "cat": "SILVER",
-      "price": "480.00",
-      "status": "2"
+      "price": "400.00",
+      "status": "3"
     },
-    "FSCK|153557|20261227|PICTURE PERFECT": {
+    "FSCK|153656|20261230|PICTURE PERFECT": {
       "venue": "INOX: South City, Kolkata",
       "time": "02:20 PM",
-      "date": "20261227",
+      "date": "20261230",
       "cat": "PICTURE PERFECT",
-      "price": "570.00",
-      "status": "0"
+      "price": "600.00",
+      "status": "1"
     },
-    "FSCK|153557|20261227|SILVER": {
+    "FSCK|153656|20261230|SILVER": {
       "venue": "INOX: South City, Kolkata",
       "time": "02:20 PM",
-      "date": "20261227",
+      "date": "20261230",
       "cat": "SILVER",
-      "price": "550.00",
-      "status": "2"
+      "price": "490.00",
+      "status": "3"
     }
   },
   "dates": {

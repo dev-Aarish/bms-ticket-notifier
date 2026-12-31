@@ -1,93 +1,12 @@
 {
-  "shows": {
-    "FSCK|153763|20270101|PICTURE PERFECT": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "10:10 AM",
-      "date": "20270101",
-      "cat": "PICTURE PERFECT",
-      "price": "380.00",
-      "status": "2"
-    },
-    "FSCK|153763|20270101|SILVER": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "10:10 AM",
-      "date": "20270101",
-      "cat": "SILVER",
-      "price": "320.00",
-      "status": "3"
-    },
-    "FSCK|153764|20270101|PICTURE PERFECT": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "01:20 PM",
-      "date": "20270101",
-      "cat": "PICTURE PERFECT",
-      "price": "550.00",
-      "status": "2"
-    },
-    "FSCK|153764|20270101|SILVER": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "01:20 PM",
-      "date": "20270101",
-      "cat": "SILVER",
-      "price": "440.00",
-      "status": "3"
-    },
-    "FSCK|153773|20270103|PICTURE PERFECT": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "10:10 AM",
-      "date": "20270103",
-      "cat": "PICTURE PERFECT",
-      "price": "380.00",
-      "status": "2"
-    },
-    "FSCK|153773|20270103|SILVER": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "10:10 AM",
-      "date": "20270103",
-      "cat": "SILVER",
-      "price": "320.00",
-      "status": "3"
-    },
-    "FSCK|153774|20270103|PICTURE PERFECT": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "01:20 PM",
-      "date": "20270103",
-      "cat": "PICTURE PERFECT",
-      "price": "500.00",
-      "status": "3"
-    },
-    "FSCK|153774|20270103|SILVER": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "01:20 PM",
-      "date": "20270103",
-      "cat": "SILVER",
-      "price": "440.00",
-      "status": "3"
-    },
-    "FSCK|153656|20261230|PICTURE PERFECT": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "02:20 PM",
-      "date": "20261230",
-      "cat": "PICTURE PERFECT",
-      "price": "600.00",
-      "status": "0"
-    },
-    "FSCK|153656|20261230|SILVER": {
-      "venue": "INOX: South City, Kolkata",
-      "time": "02:20 PM",
-      "date": "20261230",
-      "cat": "SILVER",
-      "price": "570.00",
-      "status": "2"
-    }
-  },
+  "shows": {},
   "dates": {
-    "20261230": "BOOKABLE",
-    "20261231": "AVAILABLE",
+    "20261231": "BOOKABLE",
     "20270101": "AVAILABLE",
     "20270102": "AVAILABLE",
     "20270103": "AVAILABLE",
     "20270104": "NOT_OPEN",
-    "20270105": "NOT_OPEN"
+    "20270105": "NOT_OPEN",
+    "20270106": "NOT_OPEN"
   }
 }
